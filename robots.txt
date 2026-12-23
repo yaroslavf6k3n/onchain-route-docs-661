@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yaroslavf6k3n.github.io/onchain-route-docs-661/sitemap.xml
